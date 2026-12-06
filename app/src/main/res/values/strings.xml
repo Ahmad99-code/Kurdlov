@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">KurdLov</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_chat_en">Live Chat</string>
+    <string name="tab_chat_ku">چاتی ڕاستەوخۆ</string>
+    <string name="tab_rules_en">Rules</string>
+    <string name="tab_rules_ku">یاساکان</string>
+    <string name="tab_settings_en">Settings</string>
+    <string name="tab_settings_ku">ڕێکخستن</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_brand_subtitle_en">kurdlov.com • Kurdish Community</string>
+    <string name="chat_brand_subtitle_ku">kurdlov.com • کۆمەڵگەی چاتی کوردی</string>
+    <string name="action_reload_en">Reload</string>
+    <string name="action_reload_ku">نوێکردنەوە</string>
+    <string name="action_home_en">Home</string>
+    <string name="action_home_ku">سەرەتا</string>
+    <string name="action_share_en">Share KurdLov</string>
+    <string name="action_share_ku">هاوبەشکردن</string>
+    <string name="action_open_browser_en">Open in browser</string>
+    <string name="action_open_browser_ku">کردنەوە لە وێبگەڕ</string>
+    <string name="action_fullscreen_en">Immersive mode</string>
+    <string name="action_fullscreen_ku">دۆخی پڕ شاشە</string>
+    <string name="action_exit_fullscreen_en">Show toolbar</string>
+    <string name="action_exit_fullscreen_ku">پیشاندانی سەردێڕ</string>
+    <string name="action_back_en">Back</string>
+    <string name="action_back_ku">گەڕانەوە</string>
+    <string name="share_message_en">Join me on KurdLov Kurdish Chat Community: https://kurdlov.com/</string>
+    <string name="share_message_ku">وەرە ناو کۆمەڵگەی چاتی کورد لۆڤ: https://kurdlov.com/</string>
+
+    <!-- Offline / Error State -->
+    <string name="offline_title_en">Connection Interrupted</string>
+    <string name="offline_title_ku">پەیوەندی پچڕا</string>
+    <string name="offline_body_en">Could not reach kurdlov.com. Please check your Wi-Fi or mobile data and try again.</string>
+    <string name="offline_body_ku">نەتوانرا پەیوەندی بە kurdlov.com بکرێت. تکایە ئینتەرنێتەکەت بپشکنە و دووبارە هەوڵبدەرەوە.</string>
+    <string name="action_retry_en">Retry Connection</string>
+    <string name="action_retry_ku">دووبارە هەوڵدانەوە</string>
+
+    <!-- Rules Screen -->
+    <string name="rules_hero_title_en">KurdLov Community Rules</string>
+    <string name="rules_hero_title_ku">یاساکانی چاتی کورد لۆڤ</string>
+    <string name="rules_hero_subtitle_en">Keeping our Kurdish chat rooms welcoming, respectful, and safe for everyone.</string>
+    <string name="rules_hero_subtitle_ku">بۆ پاراستنی ژینگەیەکی ئارام و ڕێزدارانە بۆ هەموو ئەندامانی کورد لۆڤ.</string>
+    <string name="rules_cta_join_en">Enter Live Chat</string>
+    <string name="rules_cta_join_ku">چوونە ناو چات</string>
+    <string name="rules_footer_note_en">Moderators &amp; Admins are active 24/7 to assist members and maintain order.</string>
+    <string name="rules_footer_note_ku">بەڕێوەبەران بەردەوام ئامادەن بۆ یارمەتیدان و پاراستنی ئارامی ژوورەکان.</string>
+
+    <string name="rule_1_title_en">Mutual Respect Always</string>
+    <string name="rule_1_title_ku">ڕێزگرتنی هاوبەش</string>
+    <string name="rule_1_desc_en">Treat every member with kindness. Insults, hate speech, racism, bullying, and threats are strictly prohibited.</string>
+    <string name="rule_1_desc_ku">ڕێزگرتن لە نێوان هەموو ئەنداماندا پێویستە. سووکایەتی، ڕەگەزپەرستی و هەڕەشەکردن بە توندی قەدەغەیە.</string>
+
+    <string name="rule_2_title_en">No Spam or Unauthorized Links</string>
+    <string name="rule_2_title_ku">قەدەغەکردنی سپام و ڕیکلام</string>
+    <string name="rule_2_desc_en">Do not flood chat rooms, post unauthorized ads, or share suspicious external links.</string>
+    <string name="rule_2_desc_ku">ناردنی پەیامی دووبارە (سپام)، ڕیکلامی بێمۆڵەت و بەستەری گوماناوی ڕێگەپێدراو نییە.</string>
+
+    <string name="rule_3_title_en">Protect Privacy &amp; Safety</string>
+    <string name="rule_3_title_ku">پاراستنی تایبەتمەندی</string>
+    <string name="rule_3_desc_en">Never share personal contact details, private conversations, or inappropriate media of yourself or others.</string>
+    <string name="rule_3_desc_ku">بڵاوکردنەوەی زانیاری کەسی، وێنە یان ڤیدیۆی نەشیاو و نهێنی کەسانی تر بە هەموو شێوەیەک قەدەغەیە.</string>
+
+    <string name="rule_4_title_en">Authentic Accounts Only</string>
+    <string name="rule_4_title_ku">بەکارهێنانی یەک هەژمار</string>
+    <string name="rule_4_desc_en">Join as a Guest or sign in with one account. Creating multiple accounts for trolling or harassment is banned.</string>
+    <string name="rule_4_desc_ku">دەتوانیت وەک میوان یان بە هەژمارێک بەشداری بکەیت. دروستکردنی چەندین هەژمار بۆ بێزارکردن قەدەغەیە.</string>
+
+    <string name="rule_5_title_en">Moderation &amp; Penalties</string>
+    <string name="rule_5_title_ku">سزاکان و چاودێری</string>
+    <string name="rule_5_desc_en">Breaking community rules may result in a temporary Mute, Kick, or permanent Ban by room admins.</string>
+    <string name="rule_5_desc_ku">پێشێلکردنی یاساکان دەبێتە هۆی بێدەنگکردن (Mute)، دەرکردن (Kick) یان بلۆککردنی هەمیشەیی.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title_en">App &amp; Preferences</string>
+    <string name="settings_title_ku">ڕێکخستنەکانی بەرنامە</string>
+    <string name="settings_language_label_en">Display Language</string>
+    <string name="settings_language_label_ku">زمانی بەرنامە</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ku">کوردی (سۆرانی)</string>
+    <string name="settings_theme_label_en">Appearance Theme</string>
+    <string name="settings_theme_label_ku">ڕووکاری بەرنامە</string>
+    <string name="settings_theme_system_en">System</string>
+    <string name="settings_theme_system_ku">سیستەم</string>
+    <string name="settings_theme_light_en">Light</string>
+    <string name="settings_theme_light_ku">ڕووناک</string>
+    <string name="settings_theme_dark_en">Dark</string>
+    <string name="settings_theme_dark_ku">تاریک</string>
+    <string name="settings_immersive_title_en">Immersive Chat Mode</string>
+    <string name="settings_immersive_title_ku">دۆخی پڕ شاشە بۆ چات</string>
+    <string name="settings_immersive_desc_en">Hide top toolbar during chat for extra room space</string>
+    <string name="settings_immersive_desc_ku">شاردنەوەی سەردێڕی سەرەوە بۆ فراوانکردنی ژووری چات</string>
+    <string name="settings_keep_screen_title_en">Keep Screen Awake</string>
+    <string name="settings_keep_screen_title_ku">هێشتنەوەی شاشە بە کراوەیی</string>
+    <string name="settings_keep_screen_desc_en">Prevent screen sleep while browsing live chat</string>
+    <string name="settings_keep_screen_desc_ku">ڕێگریکردن لە کوژانەوەی شاشە لە کاتی چاتکردندا</string>
+    <string name="settings_clear_cache_en">Clear Web Cache &amp; Cookies</string>
+    <string name="settings_clear_cache_ku">سڕینەوەی کاش و کوکیز</string>
+    <string name="settings_clear_cache_desc_en">Reset stored web sessions if login feels stuck</string>
+    <string name="settings_clear_cache_desc_ku">نوێکردنەوەی دانیشتنی وێب ئەگەر کێشەی چوونەژوورەوە هەبوو</string>
+    <string name="dialog_clear_title_en">Clear Web Data?</string>
+    <string name="dialog_clear_title_ku">داتای وێب بسڕدرێتەوە؟</string>
+    <string name="dialog_clear_body_en">This will clear cached files and sign you out of your current kurdlov.com session.</string>
+    <string name="dialog_clear_body_ku">ئەم کارە هەموو فایلە کاتییەکان دەسڕێتەوە و لە هەژماری kurdlov.com دەتباتە دەرەوە.</string>
+    <string name="dialog_confirm_en">Clear</string>
+    <string name="dialog_confirm_ku">سڕینەوە</string>
+    <string name="dialog_cancel_en">Cancel</string>
+    <string name="dialog_cancel_ku">پاشگەزبوونەوە</string>
+    <string name="cache_cleared_toast_en">Web cache and cookies cleared</string>
+    <string name="cache_cleared_toast_ku">کاش و کوکیز بە سەرکەوتوویی سڕانەوە</string>
+    <string name="about_title_en">About KurdLov</string>
+    <string name="about_title_ku">دەربارەی کورد لۆڤ</string>
+    <string name="about_desc_en">KurdLov (kurdlov.com) is an online Kurdish chat platform bringing Kurdish speakers together across the world in real-time rooms.</string>
+    <string name="about_desc_ku">کورد لۆڤ (kurdlov.com) پلاتفۆرمێکی چاتی ئۆنلاینە بۆ کۆکردنەوەی کوردزمانان لە سەرانسەری جیهان بۆ گفتوگۆ و هاوڕێیەتی.</string>
+</resources>

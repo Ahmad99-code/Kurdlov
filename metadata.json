@@ -1,0 +1,6 @@
+{
+  "name": "KurdLov",
+  "description": "Mobile Android app for the KurdLov Kurdish online chat community (kurdlov.com), featuring live chat rooms, bilingual community rules, and customizable viewing controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
